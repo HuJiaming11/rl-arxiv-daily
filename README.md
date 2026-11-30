@@ -1,4 +1,4 @@
-## Updated on 2026.11.29
+## Updated on 2026.11.30
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -229,12 +229,14 @@
 |**2026-03-16**|**Ego to World: Collaborative Spatial Reasoning in Embodied Systems via Reinforcement Learning**|Heng Zhou et.al.|[2603.14811](http://arxiv.org/abs/2603.14811)|null|
 |**2026-03-15**|**HomeGuard: VLM-based Embodied Safeguard for Identifying Contextual Risk in Household Task**|Xiaoya Lu et.al.|[2603.14367](http://arxiv.org/abs/2603.14367)|null|
 
-<p align=right>(<a href=#updated-on-20261129>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
 
 ## Imitation Learning & SFT
 
 |Publish Date|Title|Authors|PDF|Code|摘要|
 |---|---|---|---|---|---|
+|**2026-11-27**|**Imagination Needs the Right History: World-Action Models versus VLAs for Long-Horizon Dexterous Bimanual Manipulation**|Ji Pei et.al.|[2611.37173](http://arxiv.org/abs/2611.37173)|null|<think> 嗯，用户让我总结一篇论文，要求用中文精简，严格按照问题、方法、结论的格式，控制在300字以内。首先，我需要仔细阅读论文的摘要，找出核心问题和方法，然后结论。  论文标题提到Imagination Needs the Right History，比较了World-Action Models（WAM）和Video-LSTM Autoencoders（VLA）在长时双臂灵巧抓取中的应用。问题应该是关于未来想象（foresight）在部署中的有效性，特别是视觉预测和流匹配方法在复杂任务中的表现差异。  方法部分，他们测试了两种模型在九阶段任务中的表现，使用相同的数据和接口，比较了历史、时间和连续性。核心创新点可能是通过实际部署中的三个因素（历史、时间、连续性）分析模型表现，并提出了四个可验证的假设。  结论方面，发现WAM在视觉历史丰富时更准确，但实时性差，VLA在延迟下表现更好，但连续性差。需要突出核心创新点，避免技术细节。用户强调直接输出，不换行，所以要注意格式。  现在要检查是否符合所有要求：问题、方法、结论各部分是否清晰，字数是否在限制内。确保没有技术细节，比如具体的毫米数或实验阶段，而是概括主要发现。可能用户是机器人领域的研究者，需要快速了解论文贡献，所以重点放在模型比较和实际部署中的问题。 </think> 问题：未来想象在长时双臂灵巧抓取中的有效性及实现方式；方法：对比世界动作模型（WAM）与流匹配VLA在九阶段双7-DoF机械臂+20-DoF手任务中的历史利用、响应延迟与动作连续性表现，提出四条可验证假设并通过双盲实机实验验证；结论：WAM依赖视觉历史提升精度但实时性差，VLA在低延迟下更优但动作跳跃明显，未来想象需平衡历史信息与实时约束。|
+|**2026-11-27**|**Hand2Robot: An End-user Friendly Demonstration Collection Framework to Facilitate Home Deployment of Imitation Learning**|Moniruzzaman Akash et.al.|[2611.36978](http://arxiv.org/abs/2611.36978)|null|<think> 好的，我现在需要帮用户总结这篇论文，按照他们的格式要求。首先，用户给了一个具体的结构：问题、方法、结论，每部分要精简，总字数控制在300字以内，而且要突出核心创新点，避免技术细节。  先看论文标题和摘要。标题是Hand2Robot，一个让用户用手示范任务，方便家庭部署模仿学习的框架。摘要里提到他们用手的抓握方式来指导机械臂的转换，六个接触帧定义机械臂姿态，预测操作阶段选择相关动作和时间，用高斯溅射场景回放匹配机器人图像，表面肌电监督握力。实验部分在实验室和真实家庭测试，成功率不错，特别是没有力监督的情况下表现好，对比其他设备效果更好。  接下来要提炼问题。用户的问题应该是家庭环境中部署模仿学习机器人时，如何让普通用户方便地生成有效的训练数据，尤其是不需要复杂的远程操作界面。方法部分的核心创新点是用手的抓握方式和接触帧来指导机械臂，结合预测操作阶段和肌电反馈。结论是这种方法在多个任务中表现优异，尤其是未知物体上，对比其他方法效果更好。  需要注意避免技术细节，比如具体的实验设置、百分比数据可能需要简化，但用户给的例子中保留了关键数据，比如成功率。所以可能需要保留一些关键结果，但用更简洁的方式表达。比如“六实验室任务成功率88.9%”而不是详细说明是哪个机器人。  然后检查格式，严格按照问题、方法、结论，同一行，无换行，无其他解释。用户给的例子中用了中文，所以要保持中文。核心创新点要突出，比如“基于抓握动作的接触帧和操作阶段预测”这样的表述。  可能需要注意字数，用户要求300字以内，但实际例子可能更短。需要确保各部分简洁，比如问题部分可能用两句话，方法部分三到四句，结论部分两到三句。同时要确保数据准确，比如实验中的百分比和对比结果。  最后检查是否符合所有要求：格式正确，核心创新点突出，技术细节少，数据准确，字数控制。可能需要调整用词，比如“家庭环境”对应“Home Lab和真实家庭”，“表面肌电”简化为“肌电反馈”等。确保不遗漏关键对比结果，如未知的物体成功率。 </think> 问题：家庭环境中普通用户难以|
 |**2026-11-25**|**Ground Your Steps: Optimizing Sampling Schedules in Flow Matching Robot Policies**|Licheng Yang et.al.|[2611.34148](http://arxiv.org/abs/2611.34148)|null|<think> 好的，我现在需要帮用户精简总结这篇论文，按照指定的格式，控制在300字以内。首先，我得仔细阅读用户提供的资料，确保理解问题和方法的核心。  论文的问题是关于优化机械臂机器人政策的采样调度，以在固定数量的神经网络评估（NFE）预算下提高任务成功率。现有的方法可能因为采样调度不当导致生成的动作分布与演示数据不匹配。用户要求突出核心创新点，避免技术细节，所以我要抓住GYS方法的关键。  接下来看方法部分，GYS是一个无需训练的方法，通过匹配生成的和演示的动作片段分布来优化调度。具体来说，它使用截断分数差分处理每个关节的动作序列，比较两种差异：生成的片段与演示的差异，以及两个独立生成的片段之间的差异。当分布匹配时，这两种差异会一致，然后通过最小化能量距离来优化调度。需要确保这些步骤在总结中简明表达，不深入技术细节。  结论部分要说明GYS的效果，比如在RoboTwin 2.0和真实任务中的成功率提升，以及代码的可用性。用户提到要突出核心创新点，所以重点放在无需训练、分布匹配和调度优化带来的提升。  现在要检查是否符合格式要求：问题、方法、结论，每部分用【】括起，总字数不超过300字，同一行，无换行符。需要确保每个部分简洁，比如问题部分要简明指出问题，方法部分说明核心创新，结论强调结果和代码。  可能需要注意术语的简化，比如“truncated fractional differencing”可以译为“截断分数差分”而不展开。同时要确保数值结果准确，如2.8和3.3个百分点，以及代码链接正确。  最后，整合所有内容，确保流畅且符合格式，没有多余的解释或技术细节。检查字数，确保不超过限制。可能需要多次调整，比如合并句子或使用更简洁的表达方式。 </think> 【问题】机械臂机器人政策在固定NFE预算下采样调度影响动作片段分布与示范数据匹配度，制约任务成功率；【方法】GYS训练-free方法通过截断分数差分优化调度，匹配生成与示范动作片段分布，最小化能量距离差异；【结论】GYS使生成分布更接近示范分布，在RoboTwin 2.0和真实任务中提升成功率2.8-3|
 |**2026-11-25**|**WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration**|Kwunhang Wong et.al.|[2611.34043](http://arxiv.org/abs/2611.34043)|null|摘要生成失败：429 Client Error: Too Many Requests for url: https://open.bigmodel.cn/api/paas/v4/chat/completions|
 |**2026-11-24**|**Any2Act: Scaling In-Context Robot Learning from Heterogeneous Demonstrations**|Ziang Ren et.al.|[2611.32353](http://arxiv.org/abs/2611.32353)|null|<think> 嗯，用户让我用中文精简总结这篇论文，严格按照问题、方法、结论的格式，控制在300字以内。首先，我需要仔细阅读论文摘要，抓住核心内容。  论文标题是Any2Act，主要解决的是机器人上下文学习（ICL）中的问题。问题部分应该包括当前方法的局限性，比如依赖人类视频的稀缺性，以及只能处理单一或有限类型的机器人演示。方法部分要突出他们的创新点，比如统一表示、适配器训练和训练-free追踪器。结论则是成果，比如单次演示的高成功率。  用户要求突出核心创新点，避免技术细节。所以我要确保问题部分明确当前方法的不足，方法部分强调他们的关键 insight，比如执行者视角的表示，适配器训练，以及追踪器。结论部分要对比之前的方法，显示优势。  需要注意格式，所有内容在同一行，没有换行符，严格按照问题、方法、结论的顺序。字数要严格控制，可能需要多次精简。比如问题部分可以简化为现有方法受限于人类视频稀缺和单一机器人类型，方法部分用执行者视角统一表示，适配器吸收差异，训练-free追踪器，结论部分单次演示57.5%成功率，超过其他方法。  检查是否符合要求，是否遗漏核心创新点，有没有多余的技术细节。比如“训练-free tracker”是关键，必须提到。确保字数在300以内，可能需要调整用词，比如“源路由适配器”可以简化为“适配器”。最后确保没有换行，用分号分隔各部分。 </think> 问题：现有机器人上下文学习受限于人类视频稀缺性及单一机器人类型，难以跨源泛化；方法：提出Any2Act统一执行者视角的跨模态表示，训练源路由适配器吸收差异，设计训练-free追踪器滚动回溯；结论：单次演示达57.5%未调参成功率，超越传统方法。|
@@ -509,7 +511,7 @@
 |**2026-03-16**|**HapticVLA: Contact-Rich Manipulation via Vision-Language-Action Model without Inference-Time Tactile Sensing**|Konstantin Gubernatorov et.al.|[2603.15257](http://arxiv.org/abs/2603.15257)|null|
 |**2026-03-16**|**KiRAS: Keyframe Guided Self-Imitation for Robust and Adaptive Skill Learning in Quadruped Robots**|Xiaoyi Wei et.al.|[2603.15179](http://arxiv.org/abs/2603.15179)|null|
 
-<p align=right>(<a href=#updated-on-20261129>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/HuJiaming11/rl-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/HuJiaming11/rl-arxiv-daily/graphs/contributors
