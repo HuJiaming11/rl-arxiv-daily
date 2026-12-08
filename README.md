@@ -1,4 +1,4 @@
-## Updated on 2026.12.07
+## Updated on 2026.12.08
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -237,12 +237,13 @@
 |**2026-03-16**|**Ego to World: Collaborative Spatial Reasoning in Embodied Systems via Reinforcement Learning**|Heng Zhou et.al.|[2603.14811](http://arxiv.org/abs/2603.14811)|null|
 |**2026-03-15**|**HomeGuard: VLM-based Embodied Safeguard for Identifying Contextual Risk in Household Task**|Xiaoya Lu et.al.|[2603.14367](http://arxiv.org/abs/2603.14367)|null|
 
-<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261208>back to top</a>)</p>
 
 ## Imitation Learning & SFT
 
 |Publish Date|Title|Authors|PDF|Code|摘要|
 |---|---|---|---|---|---|
+|**2026-12-07**|**Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World**|Kuangji Zuo et.al.|[2612.11498](http://arxiv.org/abs/2612.11498)|null|<think> 好的，我现在需要处理用户的请求，帮他精简总结一篇论文。首先，我要仔细阅读用户提供的查询内容，确保完全理解要求。  用户给了一个论文的标题和摘要，要求按照【问题】【方法】，总字数控制在300字以内，并且要突出核心创新点，避免技术细节。输出格式必须严格按照指定，所有内容在同一行，不要换行符或其他解释。  首先，我需要解析论文的问题部分。摘要中提到，现有的 humanoid 基准存在场景来自模型资产而非真实部署环境、缺乏视觉和几何精度、仅关注刚体和铰链物体、很少支持跨体和跨场景评估。这些问题导致收集示范成本高，跨实体扩展困难，仿真到现实的基准不足。  接下来是方法部分。论文提出 Humanoid World 基准，通过激光雷达和3D Gaussian Splatting重建50个真实场景，创建1000个物理验证的资产，涵盖多种交互类型。使用编码智能体生成任务，验证每个阶段，复用技能。提供100个任务，包括基础交互、灵巧操作和长时任务，支持多种评估。  结论部分提到，现有模型在长时任务和灵巧操作上表现不佳，跨场景效果有限。在真实Unitree G1上，仿真训练的策略可以零样本迁移到基础任务，但长时任务需要少量真实数据微调。  现在需要将这些内容精简，突出核心创新点。问题部分要简明扼要，方法部分强调真实场景重建和跨体评估，结论指出仿真到现实的迁移效果。  需要注意用户强调避免技术细节，所以不需要提到LiDAR、3D Gaussian Splatting等具体技术，只需说明真实场景和物理验证资产。同时确保字数在限制内，可能需要多次调整措辞。  检查格式是否正确，所有内容在同一行，没有换行符，严格按照【问题】【方法】，总字数是否符合。可能需要合并句子，例如将问题中的多个点整合成一句话，方法中的步骤合并，结论中的结果和迁移效果合并。  最终确保输出符合用户的所有要求，没有遗漏核心创新点，如真实场景、多类型资产、跨体评估、长时任务支持等。 </think> 【问题】现有 humanoid 基准场景来自模型资产缺乏真实度与几何精度，仅支持刚体/铰链物体，|
 |**2026-12-04**|**StereoViT: Stereo Vision Transformer for Robust Robot Manipulation**|Dingxi Zhang et.al.|[2612.07985](http://arxiv.org/abs/2612.07985)|null|
 |**2026-12-04**|**LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation**|Bo Zhan et.al.|[2612.07734](http://arxiv.org/abs/2612.07734)|null|
 |**2026-12-04**|**VarValve: An Adjustable Membrane Valve for Fluidic Control in Soft Robots**|Nikola Velimirović et.al.|[2612.07501](http://arxiv.org/abs/2612.07501)|null|
@@ -532,7 +533,7 @@
 |**2026-03-16**|**HapticVLA: Contact-Rich Manipulation via Vision-Language-Action Model without Inference-Time Tactile Sensing**|Konstantin Gubernatorov et.al.|[2603.15257](http://arxiv.org/abs/2603.15257)|null|
 |**2026-03-16**|**KiRAS: Keyframe Guided Self-Imitation for Robust and Adaptive Skill Learning in Quadruped Robots**|Xiaoyi Wei et.al.|[2603.15179](http://arxiv.org/abs/2603.15179)|null|
 
-<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261208>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/HuJiaming11/rl-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/HuJiaming11/rl-arxiv-daily/graphs/contributors
