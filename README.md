@@ -1,4 +1,4 @@
-## Updated on 2026.12.08
+## Updated on 2026.12.09
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -13,6 +13,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|摘要|
 |---|---|---|---|---|---|
+|**2026-12-08**|**Task-conditioned Generative Design of Robotic Hands with Simulation in the Loop**|Yanyuan Qiao et.al.|[2612.13247](http://arxiv.org/abs/2612.13247)|null|<think> 好的，我现在需要帮用户总结这篇论文，按照他们的要求，分成问题、方法、结论三个部分，每部分要精简，控制在300字以内，并且突出核心创新点，避免技术细节。首先，我得仔细阅读用户提供的论文摘要，理解其中的关键内容。  论文标题是“Task-conditioned Generative Design of Robotic Hands with Simulation in the Loop”，摘要里提到挑战在于将任务描述转化为机械臂设计，需要提取物理要求和映射设计选择。他们的方法是用多模态大语言模型（MLLM）将任务需求转化为手部设计，结合仿真来优化，仿真中用强化学习训练控制器，并利用视觉和视频反馈。结论是这种方法能快速找到高性能设计，即使初始设计不好，也能在几次迭代内完成，并且可以快速制造部署。  接下来要按照用户给的格式，问题、方法、结论，每部分用方括号括起来，在同一行内，不换行，不用其他解释。需要确保核心创新点突出，比如MLLM生成设计、仿真反馈、视觉视频奖励，快速迭代和部署。同时避免技术细节，比如具体的强化学习训练过程可以简化为“基于仿真反馈的强化学习优化”。  检查字数，确保不超过300字。现在组织语言：  问题：任务描述转化为机械臂设计需提取物理要求并映射设计选择，传统方法效率低且依赖人工经验。  方法：提出基于多模态大语言模型生成任务条件化机械手设计，结合仿真反馈（视觉/视频奖励+强化学习优化控制器），实现快速迭代优化。  结论：可在5次内找到高性能设计，抗差性强，支持快速制造部署，验证了生成AI与多模态反馈在机械臂结构化设计中的有效性。  这样应该符合用户的要求，核心创新点都涵盖了，结构清晰，没有技术细节，符合格式。再检查一下是否在同一行，没有换行符，字数是否符合。看起来没问题。 </think> [问题]任务描述转化为机械臂设计需提取物理要求并映射设计选择，传统方法效率低且依赖人工经验[方法]提出基于多模态大语言模型生成任务条件化机械手设计，结合仿真反馈（视觉/视频奖励+强化学习优化控制器），实现快速迭代优化[结论]可在5次内找到高性能设计，抗差性强，支持快速制造部署，验证了生成AI与多|
 |**2026-12-03**|**StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion**|David Müller et.al.|[2612.06111](http://arxiv.org/abs/2612.06111)|null|
 |**2026-12-03**|**Fast-RUA: Post-Training a Real-Time Robot-Use Agent**|Yanjiang Guo et.al.|[2612.06021](http://arxiv.org/abs/2612.06021)|null|
 |**2026-12-03**|**Efficient Online Robotic Reinforcement Learning with Explicit Manifold Alignment**|Wenkai Guo et.al.|[2612.05844](http://arxiv.org/abs/2612.05844)|null|
@@ -237,12 +238,13 @@
 |**2026-03-16**|**Ego to World: Collaborative Spatial Reasoning in Embodied Systems via Reinforcement Learning**|Heng Zhou et.al.|[2603.14811](http://arxiv.org/abs/2603.14811)|null|
 |**2026-03-15**|**HomeGuard: VLM-based Embodied Safeguard for Identifying Contextual Risk in Household Task**|Xiaoya Lu et.al.|[2603.14367](http://arxiv.org/abs/2603.14367)|null|
 
-<p align=right>(<a href=#updated-on-20261208>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261209>back to top</a>)</p>
 
 ## Imitation Learning & SFT
 
 |Publish Date|Title|Authors|PDF|Code|摘要|
 |---|---|---|---|---|---|
+|**2026-12-08**|**Contact-Informed Visuomotor Interface: Learning Force-Vision Fusion in Image Space for Contact-Rich Manipulation**|Chenxi Liu et.al.|[2612.13510](http://arxiv.org/abs/2612.13510)|null|<think> 好的，我需要帮用户总结这篇论文，按照他们的格式要求。首先，用户给了一个具体的结构：问题、方法、结论，每部分要简洁，总字数控制在300字以内。而且要突出核心创新点，避免技术细节。  先看论文标题和摘要。标题是Contact-Informed Visuomotor Interface，方法是通过学习将力和视觉信息融合。摘要里提到视觉相似但接触状态不同，所以他们提出CIVI，将力和视觉信息编码到RGB中，让不同政策复用。教师网络融合力和视觉，学生渲染器生成图像残差，保持视觉和接触开关不变。冻结视觉路径用响应对齐和辅助损失，接触门控只在交互时激活。实验在多个任务上表现好，尤其是Weight Sort和真实任务的成功率提升。  现在需要提炼问题。核心问题应该是视觉相似但接触状态不同导致的多义性，影响触觉-视觉融合的准确性。方法部分要突出教师-学生框架，跨政策复用，冻结渲染器，接触门控。结论是成功提升任务表现，特别是真实场景。  要注意用户强调的不要技术细节，比如具体的损失函数或实验平台名称可能可以省略。比如LIBERO-FT、ForceBench这些具体平台可能不需要提到，但用户给的例子中结论部分提到了，所以可能需要保留。不过用户给的示例回复里结论部分提到了具体任务，所以可能需要保留。  然后检查字数，确保每部分简洁。问题部分要简明，方法突出创新点，结论用数据支持。用户示例中的结论用了百分比提升，所以需要保留关键数据。  最后确保严格按照格式，同一行，没有换行，不包含其他解释。可能需要调整措辞，确保流畅和符合要求。 </think> 问题：视觉相似性导致接触状态与交互负载多义性影响触觉-视觉融合准确性；方法：提出CIVI框架，通过教师网络融合力和视觉特征学习接触敏感表示，学生渲染器生成跨政策复用的图像残差，冻结视觉路径结合接触门控控制渲染时序；结论：在LIBERO-FT、ForceBench及真实任务中显著提升成功率（Weight Sort π0达79.0%，真实任务平均提升20.0%）。|
 |**2026-12-07**|**Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World**|Kuangji Zuo et.al.|[2612.11498](http://arxiv.org/abs/2612.11498)|null|<think> 好的，我现在需要处理用户的请求，帮他精简总结一篇论文。首先，我要仔细阅读用户提供的查询内容，确保完全理解要求。  用户给了一个论文的标题和摘要，要求按照【问题】【方法】，总字数控制在300字以内，并且要突出核心创新点，避免技术细节。输出格式必须严格按照指定，所有内容在同一行，不要换行符或其他解释。  首先，我需要解析论文的问题部分。摘要中提到，现有的 humanoid 基准存在场景来自模型资产而非真实部署环境、缺乏视觉和几何精度、仅关注刚体和铰链物体、很少支持跨体和跨场景评估。这些问题导致收集示范成本高，跨实体扩展困难，仿真到现实的基准不足。  接下来是方法部分。论文提出 Humanoid World 基准，通过激光雷达和3D Gaussian Splatting重建50个真实场景，创建1000个物理验证的资产，涵盖多种交互类型。使用编码智能体生成任务，验证每个阶段，复用技能。提供100个任务，包括基础交互、灵巧操作和长时任务，支持多种评估。  结论部分提到，现有模型在长时任务和灵巧操作上表现不佳，跨场景效果有限。在真实Unitree G1上，仿真训练的策略可以零样本迁移到基础任务，但长时任务需要少量真实数据微调。  现在需要将这些内容精简，突出核心创新点。问题部分要简明扼要，方法部分强调真实场景重建和跨体评估，结论指出仿真到现实的迁移效果。  需要注意用户强调避免技术细节，所以不需要提到LiDAR、3D Gaussian Splatting等具体技术，只需说明真实场景和物理验证资产。同时确保字数在限制内，可能需要多次调整措辞。  检查格式是否正确，所有内容在同一行，没有换行符，严格按照【问题】【方法】，总字数是否符合。可能需要合并句子，例如将问题中的多个点整合成一句话，方法中的步骤合并，结论中的结果和迁移效果合并。  最终确保输出符合用户的所有要求，没有遗漏核心创新点，如真实场景、多类型资产、跨体评估、长时任务支持等。 </think> 【问题】现有 humanoid 基准场景来自模型资产缺乏真实度与几何精度，仅支持刚体/铰链物体，|
 |**2026-12-04**|**StereoViT: Stereo Vision Transformer for Robust Robot Manipulation**|Dingxi Zhang et.al.|[2612.07985](http://arxiv.org/abs/2612.07985)|null|
 |**2026-12-04**|**LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation**|Bo Zhan et.al.|[2612.07734](http://arxiv.org/abs/2612.07734)|null|
@@ -533,7 +535,7 @@
 |**2026-03-16**|**HapticVLA: Contact-Rich Manipulation via Vision-Language-Action Model without Inference-Time Tactile Sensing**|Konstantin Gubernatorov et.al.|[2603.15257](http://arxiv.org/abs/2603.15257)|null|
 |**2026-03-16**|**KiRAS: Keyframe Guided Self-Imitation for Robust and Adaptive Skill Learning in Quadruped Robots**|Xiaoyi Wei et.al.|[2603.15179](http://arxiv.org/abs/2603.15179)|null|
 
-<p align=right>(<a href=#updated-on-20261208>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261209>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/HuJiaming11/rl-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/HuJiaming11/rl-arxiv-daily/graphs/contributors
