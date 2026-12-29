@@ -1,4 +1,4 @@
-## Updated on 2026.12.28
+## Updated on 2026.12.29
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -13,6 +13,8 @@
 
 |Publish Date|Title|Authors|PDF|Code|摘要|
 |---|---|---|---|---|---|
+|**2026-12-27**|**Koopman-Based Model Predictive Control for Trajectory Tracking of Wheeled Mobile Robots on Slippery Surfaces with Residual Reinforcement Learning**|Ashkan Jelodar et.al.|[2612.43513](http://arxiv.org/abs/2612.43513)|null|<think> 好的，我需要帮用户总结这篇论文，按照他们的格式要求。首先，用户给了一个结构：问题、方法、结论，每部分要精简，总字数控制在300字以内，而且要突出核心创新点，避免技术细节。  先看论文标题和摘要。标题里提到的是基于Koopman模型的模型预测控制，用于轮式移动机器人在滑移表面的轨迹跟踪，结合了残差强化学习。摘要里说他们整合了分析Koopman建模、MPC和残差RL，用于在空间变化的滑移表面上鲁棒的轨迹跟踪。核心创新点应该是将分析性的Koopman模型与数据驱动的残差结合，用EDMD来改进预测，然后用MPC和RL来增强控制效果。  问题部分需要明确研究的挑战。论文中提到的是轮式机器人在滑移表面跟踪轨迹的困难，传统方法可能在动态不确定条件下预测不准，控制效果差。所以问题可以总结为“轮式移动机器人在滑移表面动态不确定条件下轨迹跟踪精度低、控制鲁棒性不足”。  方法部分要突出他们的混合框架。他们用了分析性的双线性Koopman模型，基于物理原理，然后通过EDMD的数据驱动残差来优化预测，接着结合MPC作为基础控制，再用残差RL在线调整。所以方法部分可以是“提出混合框架，结合分析性Koopman建模（物理原理+EDMD残差）与MPC+残差RL，实现多步预测与自适应控制”。  结论部分要说明结果。仿真显示预测准确性和跟踪性能优于传统方法，方法可解释、易部署、可迁移。结论可以写“仿真验证其预测精度与跟踪性能优于传统方法，提供可解释、易部署的滑移表面自主导航方案”。  现在要检查是否符合格式要求：问题、方法、结论，同一行，无换行，字数控制。用户强调直接输出，所以不需要解释，严格按照格式。还要确保核心创新点突出，比如分析Koopman加数据残差，MPC+RL的结构，以及结果的优势。  最后检查字数，确保不超过300字。可能需要调整用词更简练，比如“动态不确定条件”简化为“动态不确定”，“残差强化学习”简化为“残差RL”。确保每个部分不超过两句话，用词准确，没有技术细节。比如问题中的“|
+|**2026-12-26**|**MidRobo: Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents**|Hengyu Shi et.al.|[2612.43021](http://arxiv.org/abs/2612.43021)|null|<think> 好的，我现在需要帮用户总结这篇论文，按照他们的格式要求。首先，我得仔细阅读用户提供的论文摘要，理解核心内容。用户要求用中文精简总结，控制在300字以内，分问题、方法、结论三部分，每部分要突出创新点，避免技术细节。  首先看问题部分。论文提到预训练的多模态基础模型擅长视觉推理和编码，但缺乏物理机器人交互，导致模型难以将视觉观察映射为闭环3D动作轨迹，也不能适应执行反馈，存在分布差距。现有VLA模型和开源机器人代理主要依赖教师蒸馏或领域特定的后训练，限制了形态和未见的扰动泛化。所以问题应该是：预训练多模态模型缺乏物理交互，导致无法有效生成闭环动作轨迹并适应反馈，现有方法依赖特定后训练，泛化能力受限。  接下来是方法部分。MidRobo的创新点包括中间训练框架，将异构机器人日志编译为高效闭环监督的Python代码，使用双模式推理接口，去除封装模板，压缩自由空间运动为标准循环，保留接触和恢复的逐步反馈。然后他们构建了4.45B的验证数据集，包含四个支柱，接着进行0.37B的余弦退火。核心方法应该是中间训练框架、异构数据编译、双模式接口和验证数据集构建。  结论部分，MidRobo从单一检查点实现跨形态操作，提升下游监督微调、选择性推理和在线强化学习，同时增强空间视觉感知而不削弱多模态理解。所以结论应突出跨形态泛化、多种下游任务提升和感知平衡。  现在需要检查是否符合格式，所有内容在同一行，无换行，不包含其他解释。确保问题、方法、结论各部分准确，突出创新点，比如中间训练、数据编译、双模式接口、验证数据集，以及结论中的跨形态和任务提升。注意字数，可能需要调整用词更简洁。例如，问题部分可以更精炼，方法部分强调核心创新步骤，结论部分明确成果。最后确保总字数在300以内，可能需要删减冗余词汇，比如“编译为高效闭环监督的Python代码”可以简化为“编译为高效闭环Python监督”。检查是否遗漏关键点，比如公开数据、统一检查点等。最终整合成三部分，每部分用分号分隔，|
 |**2026-12-24**|**RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents**|Zhexuan Xu et.al.|[2612.41437](http://arxiv.org/abs/2612.41437)|null|
 |**2026-12-24**|**DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos**|Haoxuan Xu et.al.|[2612.40788](http://arxiv.org/abs/2612.40788)|null|
 |**2026-12-24**|**Constrained Chunking: Online Policy Optimization for Contact-Rich Manipulation via Inference-Time Refinement**|Yuxing Qin et.al.|[2612.40531](http://arxiv.org/abs/2612.40531)|null|
@@ -261,12 +263,15 @@
 |**2026-03-16**|**Ego to World: Collaborative Spatial Reasoning in Embodied Systems via Reinforcement Learning**|Heng Zhou et.al.|[2603.14811](http://arxiv.org/abs/2603.14811)|null|
 |**2026-03-15**|**HomeGuard: VLM-based Embodied Safeguard for Identifying Contextual Risk in Household Task**|Xiaoya Lu et.al.|[2603.14367](http://arxiv.org/abs/2603.14367)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Imitation Learning & SFT
 
 |Publish Date|Title|Authors|PDF|Code|摘要|
 |---|---|---|---|---|---|
+|**2026-12-26**|**MidRobo: Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents**|Hengyu Shi et.al.|[2612.43021](http://arxiv.org/abs/2612.43021)|null|<think> 好的，我现在需要处理用户的请求，帮他精简总结一篇论文。首先，我得仔细阅读用户提供的资料。论文标题是MidRobo，主要关于可验证数据合成和中间训练，用于具身化编程代理。用户要求按照【问题】【方法】，总字数控制在300字以内，并且要突出核心创新点，避免技术细节。  首先，我需要明确论文的问题是什么。根据摘要，问题在于预训练的多模态基础模型缺乏物理机器人交互，导致视觉观察与闭环三维动作轨迹的映射不足，无法适应执行反馈，存在形态差异和未见的扰动。现有方法依赖教师蒸馏或领域特定的后训练，限制了泛化能力。  接下来是方法部分。MidRobo的创新点包括中间训练框架，将异构机器人日志转化为高效闭环监督，使用可切换的双模推理接口，去除包装代码和压缩自由空间运动，保留接触和恢复反馈。他们构建了一个验证过的4.45B四支柱语料库，进行余弦退火，从单一检查点实现跨形态操控，提升下游任务，同时不削弱多模态理解。  现在需要将这些内容精简，确保核心创新点突出。问题部分要简明，方法部分强调框架和语料库构建，以及结果。注意总字数限制，可能需要调整措辞，比如“锅炉 plate-free”改为“无样板代码”，“loop-compacted”用“循环压缩”等。同时确保格式正确，所有内容在同一行，无换行符，严格按照用户要求的结构输出。 </think> 【问题】预训练多模态模型缺乏物理机器人交互导致视觉动作映射不足且泛化受限【方法】MidRobo构建验证型四支柱语料库通过双模推理接口压缩运动轨迹与去除包装代码实现高效闭环监督进行跨形态零重复余弦退火训练【结论】单模型支持跨形态操控与多种下游任务提升且不削弱多模态理解|
+|**2026-12-26**|**Unsupervised Vision-Action Misbehavior Detection for Iterative Cleaning of Training Data in Autonomous Driving**|Yuang Geng et.al.|[2612.42905](http://arxiv.org/abs/2612.42905)|null|<think> 好的，我现在需要帮用户精简总结这篇论文。首先，用户的要求很明确，要严格按照【问题】【方法】，总字数控制在300字以内，并且要突出核心创新点，避免技术细节。同时，用户强调直接输出总结内容，不要换行符和其他解释。  首先，我得仔细阅读论文摘要，抓住核心问题和方法。问题部分主要是自动驾驶训练数据中的视觉-动作不匹配行为（misbehavior）难以检测，因为它们没有标签，且依赖图像和动作的关系。传统方法可能无法有效识别这些异常，导致数据质量下降。  接下来是方法部分。论文提出的是自演进的数据清洗框架，使用无监督的方法。关键点包括双编码器自编码器，将图像和动作编码到共享潜在空间，然后通过新的潜在参考损失创建正常和异常对的重建差距。然后这个自编码器被整合到迭代流程中，每个周期过滤异常，训练清洁控制器，再部署收集更高质量数据，逐步降低异常比例。实验结果显示在四次迭代后异常率从20%降到5%以下，接近理想控制器。  现在需要将这些信息浓缩，确保符合格式要求。问题部分要简明，方法部分突出创新点：双编码器自编码器+潜在参考损失+迭代流程。结论部分提到效果，但用户要求只输出问题和方法，所以可能不需要结论。但用户给的示例中有结论部分，可能需要确认。不过根据用户提供的示例，可能用户希望包括结论，但根据当前查询，用户可能只需要问题和方法。需要再仔细看用户的要求。  用户提供的示例中有【问题】【方法】【结论】，但当前查询的指示是“请用中文精简总结以下论文，严格按照【问题】【方法】，总字数控制在300字以内”，所以可能用户希望只包括问题和方法，但原示例中却包含了结论。可能用户有误，或者需要进一步确认。但根据当前指示，用户可能希望只输出问题和方法。但原示例中的回答却包含了结论，可能用户希望包括结论。需要仔细检查。  仔细看用户的问题：用户给出的示例中，输出包括【问题】【方法】【结论】，但当前查询的指示是“严格按照【问题】【方法】，总字数控制在300字以内”。这里可能存在矛盾。可能用户希望只输出问题和方法，但示例中却包含了结论。需要确认。  但根据用户提供的查询，用户明确要求“|
+|**2026-12-26**|**POINSOT: A Five-Point View of Simulation-Only Training for Humanoid Loco-Manipulation**|Hongming Chen et.al.|[2612.42774](http://arxiv.org/abs/2612.42774)|null|<think> 嗯，用户让我总结一篇关于POINSOT的论文，按照问题、方法、结论的格式，控制在300字以内，还要突出核心创新点，避免技术细节。首先，我需要仔细阅读论文摘要，找出关键部分。  论文的问题应该是 humanoid 在复杂地形如楼梯上协调步态和抓取物体的困难，传统方法收集示范困难，尤其是地形或物体位置变化时。方法部分提到了五点目标（骨盆位置、手部姿态、脚踝位置），用模拟环境训练追踪器，生成示范，闭环反馈调整，然后通过渲染视图微调模型。结论是效果显著，在模拟中98.9%成功，实际机器人也完成任务。  要确保不遗漏核心创新点：五点目标、模拟训练追踪器、闭环反馈、直接目标调整。避免技术细节如厘米级精度、具体算法名称。然后按照格式把问题、方法、结论用中文精简，同一行，无换行符，总字数检查。可能用户是研究人员或开发者，需要快速了解论文贡献，用于后续工作或评估。需要确保语言简洁，信息准确，符合格式要求。 </think> 问题： humanoid在动态地形（如楼梯）上协调步态与抓取的复杂示范采集困难；方法：提出五点目标（骨盆位姿、手部姿态、踝部位置）模拟训练框架，通过地形感知追踪器生成多对象位姿示范，闭环反馈动态修正手部目标，渲染环境交互微调VLA模型；结论：五点接口使VLA预测成功率98.9%（对比40.9%），实际机器人实现复杂地形抓取与开门任务。|
 |**2026-12-24**|**R3M-WAM: Rethinking End-to-End Memory Supervision for History-Dependent Robotic Manipulation**|Yiqi Deng et.al.|[2612.40741](http://arxiv.org/abs/2612.40741)|null|
 |**2026-12-24**|**Constrained Chunking: Online Policy Optimization for Contact-Rich Manipulation via Inference-Time Refinement**|Yuxing Qin et.al.|[2612.40531](http://arxiv.org/abs/2612.40531)|null|
 |**2026-12-24**|**The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming**|Joung Min Choi et.al.|[2612.40286](http://arxiv.org/abs/2612.40286)|null|
@@ -581,7 +586,7 @@
 |**2026-03-16**|**HapticVLA: Contact-Rich Manipulation via Vision-Language-Action Model without Inference-Time Tactile Sensing**|Konstantin Gubernatorov et.al.|[2603.15257](http://arxiv.org/abs/2603.15257)|null|
 |**2026-03-16**|**KiRAS: Keyframe Guided Self-Imitation for Robust and Adaptive Skill Learning in Quadruped Robots**|Xiaoyi Wei et.al.|[2603.15179](http://arxiv.org/abs/2603.15179)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/HuJiaming11/rl-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/HuJiaming11/rl-arxiv-daily/graphs/contributors
